@@ -18,7 +18,7 @@ You say what you did in Arabic, in your own dialect, and get an English CV that 
 
 <a href="https://github.com/d0deh/cvana"><img src="https://raw.githubusercontent.com/d0deh/cvana/main/docs/images/cv-english.png" alt="An English CV in CVana with one line open, showing the Arabic words it came from" width="720"></a>
 
-### [Bus tracking for Hajj](https://github.com/DarwishAlmahfouz/busrecpy)
+### [Bus tracking for Hajj](https://github.com/d0deh/hajj-bus-tracker)
 
 I worked on this during Hajj 2026. It kept checking where the season's buses were for 31 days and saved 28.6 million records from 24,403 plates. The code is private because it was contract work, but the page explains how it was put together.
 
