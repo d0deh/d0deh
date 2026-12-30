@@ -28,11 +28,11 @@ Your building is voting on something, and you want to know if it will pass. Tap 
 
 ### [Sutoor سطور](https://github.com/d0deh/sutoor)
 
-Paste a Saudi job advert and see whether it's worth applying, and why. It points to the exact words it read, asks about what the advert leaves out, and warns you when someone wants money from you.
+Paste a Saudi job advert and see what's wrong with it before you apply. It marks the words that should worry you, like a fee, a kept passport or 84 hours a week, and shows you the lines it couldn't understand. It's a beta, and it can miss things.
 
 **[Try it](https://sutoor-jobs.vercel.app)**
 
-<a href="https://sutoor-jobs.vercel.app"><img src="https://raw.githubusercontent.com/d0deh/sutoor/main/docs/images/example.png" alt="Sutoor saying Maybe worth applying, beside strips with the job, places, salary, hours and skills from the advert" width="720"></a>
+<a href="https://sutoor-jobs.vercel.app"><img src="https://raw.githubusercontent.com/d0deh/sutoor/main/docs/images/computer.jpg" alt="Sutoor: a lit panel in a metro station holds a job advert with two marked phrases, beside the words Ask first, 60 hours a week" width="720"></a>
 
 ### [Survey Reports](https://github.com/d0deh/survey-to-slides)
 
