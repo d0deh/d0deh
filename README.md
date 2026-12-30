@@ -22,9 +22,9 @@ You say what you did in Arabic, in your own dialect, and get an English CV that 
 
 Your building is voting on something, and you want to know if it will pass. Tap each flat that said yes and its light comes on. Misha counts by the Saudi law on shared buildings, as I read it, and tells you whose yes is still missing.
 
-**[Try it](https://misha.d0deh7.workers.dev)**
+**[Try it](https://misha.d0deh7.workers.dev/en/)**
 
-<a href="https://misha.d0deh7.workers.dev"><img src="https://raw.githubusercontent.com/d0deh/misha-vote/main/docs/images/vote.jpg" alt="Misha: an apartment building at dusk with lit windows for yes, a closed shutter for no, and the words Two more yeses and it passes" width="720"></a>
+<a href="https://misha.d0deh7.workers.dev/en/"><img src="https://raw.githubusercontent.com/d0deh/misha-vote/main/docs/images/vote.jpg" alt="Misha: an apartment building at dusk with lit windows for yes, a closed shutter for no, and the words Two more yeses and it passes" width="720"></a>
 
 ### [Sutoor سطور](https://github.com/d0deh/sutoor)
 
