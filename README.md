@@ -24,7 +24,7 @@ Your building is voting on something, and you want to know if it will pass. Tap 
 
 **[Try it](https://misha.d0deh7.workers.dev)**
 
-<a href="https://misha.d0deh7.workers.dev"><img src="https://raw.githubusercontent.com/d0deh/misha-vote/main/docs/images/vote.png" alt="Misha showing a building of nine flats, with lit windows for yes, closed shutters for no, and the words Any one more yes" width="720"></a>
+<a href="https://misha.d0deh7.workers.dev"><img src="https://raw.githubusercontent.com/d0deh/misha-vote/main/docs/images/vote.jpg" alt="Misha: an apartment building at dusk with lit windows for yes, a closed shutter for no, and the words Two more yeses and it passes" width="720"></a>
 
 ### [Sutoor سطور](https://github.com/d0deh/sutoor)
 
@@ -36,11 +36,11 @@ Paste a Saudi job advert and see whether it's worth applying, and why. It points
 
 ### [Survey Reports](https://github.com/d0deh/survey-to-slides)
 
-Drop in a building survey from Excel and get a PowerPoint with charts you can still edit. The file never leaves your browser.
+Drop in a survey from Excel, in Arabic or English, and get a PowerPoint with charts you can still edit. It asks you when it isn't sure what a column means. The file never leaves your browser.
 
 **[Try it](https://survey.d0deh7.workers.dev)**
 
-<a href="https://survey.d0deh7.workers.dev"><img src="https://raw.githubusercontent.com/d0deh/survey-to-slides/main/docs/images/report.png" alt="Survey Reports showing the buildings of a survey, sorted into streets by their type" width="720"></a>
+<a href="https://survey.d0deh7.workers.dev"><img src="https://raw.githubusercontent.com/d0deh/survey-to-slides/main/docs/images/start.png" alt="Survey Reports: a meeting room with a finished slide on its screen, above the sheet the slide was made from" width="720"></a>
 
 ### [Bumper طارة](https://github.com/d0deh/bumper)
 
@@ -48,7 +48,7 @@ A gym and diet checklist you finish in ten seconds. Every habit is a weight plat
 
 **[Try it](https://bumper.d0deh7.workers.dev)**
 
-<a href="https://bumper.d0deh7.workers.dev"><img src="https://raw.githubusercontent.com/d0deh/bumper/main/docs/pictures/day.png" alt="Bumper with three of five plates on the bar" width="720"></a>
+<a href="https://bumper.d0deh7.workers.dev"><img src="https://raw.githubusercontent.com/d0deh/bumper/main/docs/pictures/day.png" alt="Bumper: a barbell in a rack with all five plates on it, beside the day's five habits, all ticked" width="720"></a>
 
 ### [Bus tracking for Hajj](https://github.com/d0deh/hajj-bus-tracker)
 
