@@ -30,17 +30,17 @@ Your building is voting on something, and you want to know if it will pass. Tap 
 
 Paste a Saudi job advert and see what's wrong with it before you apply. It marks the words that should worry you, like a fee, a kept passport or 84 hours a week, and shows you the lines it couldn't understand. It's a beta, and it can miss things.
 
-**[Try it](https://sutoor-jobs.vercel.app)**
+**[Try it](https://sutoor-jobs.vercel.app/en)**
 
-<a href="https://sutoor-jobs.vercel.app"><img src="https://raw.githubusercontent.com/d0deh/sutoor/main/docs/images/computer.jpg" alt="Sutoor: a lit panel in a metro station holds a job advert with two marked phrases, beside the words Ask first, 60 hours a week" width="720"></a>
+<a href="https://sutoor-jobs.vercel.app/en"><img src="https://raw.githubusercontent.com/d0deh/sutoor/main/docs/images/computer.jpg" alt="Sutoor: a lit panel in a metro station holds a job advert with two marked phrases, beside the words Ask first, 60 hours a week" width="720"></a>
 
 ### [Survey Reports](https://github.com/d0deh/survey-to-slides)
 
 Drop in a survey from Excel, in Arabic or English, and get a PowerPoint with charts you can still edit. It asks you when it isn't sure what a column means. The file never leaves your browser.
 
-**[Try it](https://survey.d0deh7.workers.dev)**
+**[Try it](https://survey.d0deh7.workers.dev/en/)**
 
-<a href="https://survey.d0deh7.workers.dev"><img src="https://raw.githubusercontent.com/d0deh/survey-to-slides/main/docs/images/start.png" alt="Survey Reports: a meeting room with a finished slide on its screen, above the sheet the slide was made from" width="720"></a>
+<a href="https://survey.d0deh7.workers.dev/en/"><img src="https://raw.githubusercontent.com/d0deh/survey-to-slides/main/docs/images/start.png" alt="Survey Reports: a meeting room with a finished slide on its screen, above the sheet the slide was made from" width="720"></a>
 
 ### [Bumper طارة](https://github.com/d0deh/bumper)
 
